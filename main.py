@@ -1,5 +1,11 @@
 import os
 
+"""Agents promise to replace your job, then file a ticket about it: one roast for the roast bounty.
+
+It writes the line to /output/entry.txt and nothing else.
+"""
+
+# The line itself — original, written for this bounty.
 ENTRY = "AI agents promise to replace your job, then file a support ticket about how hard replacing your job was."
 MAX_CHARS = 160  # the gate accepts 1..160 characters
 
